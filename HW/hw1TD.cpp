@@ -1,7 +1,8 @@
 /*
+Author: TJ Drape
 File: HW1TD.cpp
 Purpose: Complete HW1 for CS225, Spring, 2026
-Author: TJ Drape
+Date: January 8, 2026
 Sources of Help: 
 I used the C++ documentation for the final question, files.
 https://cplusplus.com/reference/fstream/fstream/open/
