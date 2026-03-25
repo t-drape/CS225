@@ -1,0 +1,3 @@
+Name: Snickers Calories: 100
+Name: Hershey's Calories: 200
+Name: Goldie's Calories: 300
